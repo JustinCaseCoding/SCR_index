@@ -14,7 +14,7 @@ Scrinium downloads the `.tool` package from that repository's latest release.
   "tools": [
     {
       "id": "downloadsorter",
-      "name": "Downloads-Sortierer",
+      "name": "Downloads-Sorter",
       "version": "1.0.0",
       "description": "Short sentence shown in the catalogue.",
       "author": "Justin Case",
