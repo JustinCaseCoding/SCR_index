@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "tools": [
+    {
+      "id": "downloadsorter",
+      "name": "Downloads-Sortierer",
+      "version": "1.0.0",
+      "description": "Sortiert den Downloads-Ordner in Unterordner und kann das rueckgaengig machen.",
+      "author": "Justin Case",
+      "repo": "JustinCaseCoding/SCR_downloads",
+      "asset": "downloadsorter.tool"
+    }
+  ]
+}
