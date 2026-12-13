@@ -50,6 +50,10 @@ Entries without `repo` or `asset` are ignored by Scrinium.
 Scrinium checks the manifest of every download before installing anything;
 packages are never executed during the install.
 
+## Scrinium docs
+
+View my repository [SCR_docs](https://github.com/JustinCaseCoding/SCR_docs) to learn how you can make your own tools!
+
 ## License
 
 AGPL-3.0, see [LICENSE](LICENSE).
