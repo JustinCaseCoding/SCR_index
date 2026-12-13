@@ -3,9 +3,9 @@
   "tools": [
     {
       "id": "downloadsorter",
-      "name": "Downloads-Sortierer",
+      "name": "Download Sorter",
       "version": "2.0.0",
-      "description": "Sortiert den Downloads-Ordner in Unterordner und kann das rückgängig machen.",
+      "description": "Sorts the downloads folder into subfolders and can undo the run.",
       "author": "Justin Case",
       "repo": "JustinCaseCoding/SCR_downloads",
       "asset": "downloadsorter.tool"
