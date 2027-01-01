@@ -9,6 +9,17 @@
       "author": "Justin Case",
       "repo": "JustinCaseCoding/SCR_downloads",
       "asset": "downloadsorter.tool"
+    },
+    {
+      "id": "testtool",
+      "name": "Test Tool",
+      "version": "1.0.0",
+      "description": "Exercises the full Scrinium tool contract and runs an internal self-test.",
+      "author": "Justin Case",
+      "repo": "JustinCaseCoding/SCR_testtool",
+      "tag": "v1.0.0",
+      "asset": "testtool.tool",
+      "sha256": "5786ea525a77fa3d0ddea94df150fce97d79a921d262770df5a67130840374e9"
     }
   ]
 }
